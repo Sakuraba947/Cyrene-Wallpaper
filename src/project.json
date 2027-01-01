@@ -1,0 +1,1170 @@
+{
+  "title": "昔涟 · 再度和你（星海回响）",
+  "description": "轻点身体打开时钟，点表盘上方的「专注」开始一轮专注、安排休息或快速计时。点今日统计查看近七天记录。\n轻点星星，看昔涟的目光追随星光。接住流星许愿，寻找偶尔出现的稀有星。\n顺时针拖动表盘设定倒计时，到点播放 TruE 人声版，轻点「我知道了」恢复伴奏。\n双眼跟随鼠标，停留后自然回正。四种互动表情，40 条语音独立口型。右侧元素标记默认隐藏。\n轻点身体查看时间，轻抚头顶或轻点脸颊。上方手掌牵手，下方手掌送花，点晶体泛起涟漪。长按约一秒，或在同一位置轻点三次。\n点腰间蔷薇查看相伴记录。每天在星空里寻找五颗菱星，最后一颗会开花，唤来流星雨。生日和纪念日请在属性中填月日。\n实时分层立绘 · TruE 伴奏 · 40 条中文语音，每轮随机播放\n语音来自《再度和你》与哔哩哔哩星穹铁道 Wiki 昔涟语音页，中文配音为宴宁。",
+  "type": "web",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 5,
+        "type": "color",
+        "text": "ui_browse_properties_scheme_color",
+        "value": "0.47 0.35 0.69"
+      },
+      "music": {
+        "index": 0,
+        "order": 100,
+        "text": "背景音乐 · TruE",
+        "type": "bool",
+        "value": true
+      },
+      "volume": {
+        "index": 1,
+        "order": 101,
+        "text": "音乐音量",
+        "type": "slider",
+        "value": 26,
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "voice": {
+        "index": 2,
+        "order": 102,
+        "text": "点击播放昔涟语音（40 条）",
+        "type": "bool",
+        "value": true
+      },
+      "voicelevel": {
+        "index": 3,
+        "order": 103,
+        "text": "语音音量",
+        "type": "slider",
+        "value": 78,
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "always": {
+        "index": 4,
+        "order": 104,
+        "text": "常驻时钟和日期",
+        "type": "bool",
+        "value": false
+      },
+      "petals": {
+        "index": 5,
+        "order": 105,
+        "text": "花瓣飘落",
+        "type": "bool",
+        "value": true
+      },
+      "motion": {
+        "index": 6,
+        "order": 106,
+        "text": "立绘动作幅度",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "rate": {
+        "index": 7,
+        "order": 107,
+        "text": "立绘速度",
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 130,
+        "editable": true
+      },
+      "framing": {
+        "index": 8,
+        "order": 108,
+        "text": "画面构图",
+        "type": "combo",
+        "value": "portrait",
+        "options": [
+          {
+            "label": "全景扩图 · 16∶10",
+            "value": "portrait"
+          },
+          {
+            "label": "原始宽银幕 · 上下留黑",
+            "value": "cinema"
+          }
+        ]
+      },
+      "touchpanel": {
+        "index": 9,
+        "order": 109,
+        "text": "轻触与陪伴",
+        "type": "group"
+      },
+      "tapclock": {
+        "index": 10,
+        "order": 110,
+        "text": "轻点身体 · 时钟与日期",
+        "type": "bool",
+        "value": true
+      },
+      "tapvoice": {
+        "index": 11,
+        "order": 111,
+        "text": "轻点身体 · 语音",
+        "type": "bool",
+        "value": true
+      },
+      "headtap": {
+        "index": 12,
+        "order": 112,
+        "text": "轻点发顶 · 星光",
+        "type": "bool",
+        "value": true
+      },
+      "stroke": {
+        "index": 13,
+        "order": 113,
+        "text": "来回轻抚发顶 · 落花",
+        "type": "bool",
+        "value": true
+      },
+      "cheek": {
+        "index": 14,
+        "order": 114,
+        "text": "轻点脸颊 · 害羞回应",
+        "type": "bool",
+        "value": true
+      },
+      "closeeyes": {
+        "index": 15,
+        "order": 115,
+        "text": "互动时轻闭双眼",
+        "type": "bool",
+        "value": true
+      },
+      "rose": {
+        "index": 16,
+        "order": 116,
+        "text": "互动时脸颊泛红",
+        "type": "bool",
+        "value": true
+      },
+      "strand": {
+        "index": 17,
+        "order": 117,
+        "text": "划过长发 · 发梢流光",
+        "type": "bool",
+        "value": true
+      },
+      "holdhand": {
+        "index": 18,
+        "order": 118,
+        "text": "上方手掌 · 牵手光带",
+        "type": "bool",
+        "value": true
+      },
+      "giveflower": {
+        "index": 19,
+        "order": 119,
+        "text": "下方手掌 · 赠送水晶花",
+        "type": "bool",
+        "value": true
+      },
+      "ripple": {
+        "index": 20,
+        "order": 120,
+        "text": "掌间晶体 · 记忆涟漪",
+        "type": "bool",
+        "value": true
+      },
+      "combo": {
+        "index": 21,
+        "order": 121,
+        "text": "连续轻点三次 · 特殊回应",
+        "type": "bool",
+        "value": true
+      },
+      "longhold": {
+        "index": 22,
+        "order": 122,
+        "text": "按住角色一秒 · 安静陪伴",
+        "type": "bool",
+        "value": true
+      },
+      "glint": {
+        "index": 23,
+        "order": 123,
+        "text": "点击位置的星屑",
+        "type": "bool",
+        "value": true
+      },
+      "safeinput": {
+        "index": 24,
+        "order": 124,
+        "text": "忽略拖选与误触",
+        "type": "bool",
+        "value": true
+      },
+      "cooldown": {
+        "index": 25,
+        "order": 125,
+        "text": "重复互动冷却",
+        "type": "bool",
+        "value": true
+      },
+      "voicepanel": {
+        "index": 26,
+        "order": 126,
+        "text": "语音与问候",
+        "type": "group"
+      },
+      "contextvoice": {
+        "index": 27,
+        "order": 127,
+        "text": "按互动情景挑选语音",
+        "type": "bool",
+        "value": true
+      },
+      "firsthello": {
+        "index": 28,
+        "order": 128,
+        "text": "每日首次轻点身体 · 问候",
+        "type": "bool",
+        "value": true
+      },
+      "morning": {
+        "index": 29,
+        "order": 129,
+        "text": "清晨问候 · 5 至 10 时",
+        "type": "bool",
+        "value": true
+      },
+      "night": {
+        "index": 30,
+        "order": 130,
+        "text": "深夜问候 · 22 至 5 时",
+        "type": "bool",
+        "value": true
+      },
+      "idleline": {
+        "index": 31,
+        "order": 131,
+        "text": "互动后安静 15 分钟 · 主动搭话一次",
+        "type": "bool",
+        "value": false
+      },
+      "recordpanel": {
+        "index": 32,
+        "order": 132,
+        "text": "回忆与星空",
+        "type": "group"
+      },
+      "journal": {
+        "index": 33,
+        "order": 133,
+        "text": "轻点腰花 · 回忆星盘",
+        "type": "bool",
+        "value": true
+      },
+      "affection": {
+        "index": 34,
+        "order": 134,
+        "text": "好感度与阶段特效",
+        "type": "bool",
+        "value": true
+      },
+      "together": {
+        "index": 35,
+        "order": 135,
+        "text": "记录相伴天数与时长",
+        "type": "bool",
+        "value": true
+      },
+      "weekly": {
+        "index": 36,
+        "order": 136,
+        "text": "每相伴七天 · 流星雨",
+        "type": "bool",
+        "value": true
+      },
+      "constellation": {
+        "index": 37,
+        "order": 137,
+        "text": "每日寻星 · 点亮五颗菱星",
+        "type": "bool",
+        "value": true
+      },
+      "starwander": {
+        "index": 38,
+        "order": 138,
+        "text": "寻星 · 轻微漂移",
+        "type": "bool",
+        "value": true
+      },
+      "starhint": {
+        "index": 39,
+        "order": 139,
+        "text": "寻星 · 靠近时泛光",
+        "type": "bool",
+        "value": true
+      },
+      "shower": {
+        "index": 40,
+        "order": 140,
+        "text": "集齐星星 · 流星雨",
+        "type": "bool",
+        "value": true
+      },
+      "cycle": {
+        "index": 41,
+        "order": 141,
+        "text": "随本地时间变化的天光",
+        "type": "bool",
+        "value": true
+      },
+      "birthdayfx": {
+        "index": 42,
+        "order": 142,
+        "text": "生日祝福与花雨",
+        "type": "bool",
+        "value": true
+      },
+      "birthday": {
+        "index": 43,
+        "order": 143,
+        "text": "生日月日（例如 06-18）",
+        "type": "textinput",
+        "value": ""
+      },
+      "datefx": {
+        "index": 44,
+        "order": 144,
+        "text": "纪念日祝福与花雨",
+        "type": "bool",
+        "value": true
+      },
+      "specialday": {
+        "index": 45,
+        "order": 145,
+        "text": "纪念日月日（留空为初遇周年）",
+        "type": "textinput",
+        "value": ""
+      },
+      "clearable": {
+        "index": 46,
+        "order": 146,
+        "text": "允许重置记录 · 长按星盘再确认",
+        "type": "bool",
+        "value": false
+      },
+      "eyepanel": {
+        "index": 47,
+        "order": 147,
+        "text": "目光与眼睑",
+        "type": "group"
+      },
+      "lookat": {
+        "index": 48,
+        "order": 148,
+        "value": true,
+        "text": "双眼跟随鼠标",
+        "type": "bool"
+      },
+      "gazeamount": {
+        "index": 49,
+        "order": 149,
+        "value": 83,
+        "text": "视线移动幅度",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "idleeyes": {
+        "index": 50,
+        "order": 150,
+        "value": true,
+        "text": "静止时微小视线变化",
+        "type": "bool"
+      },
+      "eyeglow": {
+        "index": 51,
+        "order": 151,
+        "value": true,
+        "text": "虹膜高光呼吸",
+        "type": "bool"
+      },
+      "facefocus": {
+        "index": 52,
+        "order": 152,
+        "value": true,
+        "text": "让星光避开眼睛和嘴唇",
+        "type": "bool"
+      },
+      "autolids": {
+        "index": 53,
+        "order": 153,
+        "value": true,
+        "text": "自然眨眼",
+        "type": "bool"
+      },
+      "layerlids": {
+        "index": 54,
+        "order": 154,
+        "value": true,
+        "text": "独立眼睑和睫毛",
+        "type": "bool"
+      },
+      "expressionpanel": {
+        "index": 55,
+        "order": 155,
+        "text": "互动表情",
+        "type": "group"
+      },
+      "beam": {
+        "index": 56,
+        "order": 156,
+        "value": true,
+        "text": "微笑 · 摸头、牵手与送花",
+        "type": "bool"
+      },
+      "timid": {
+        "index": 57,
+        "order": 157,
+        "value": true,
+        "text": "含羞 · 脸颊与轻抚",
+        "type": "bool"
+      },
+      "wonder": {
+        "index": 58,
+        "order": 158,
+        "value": true,
+        "text": "惊喜 · 晶体、连点与寻星",
+        "type": "bool"
+      },
+      "serene": {
+        "index": 59,
+        "order": 159,
+        "value": true,
+        "text": "安心 · 长按与轻抚",
+        "type": "bool"
+      },
+      "browmotion": {
+        "index": 60,
+        "order": 160,
+        "value": true,
+        "text": "眉梢随表情变化",
+        "type": "bool"
+      },
+      "vocalpanel": {
+        "index": 61,
+        "order": 161,
+        "text": "台词口型",
+        "type": "group"
+      },
+      "lipsync": {
+        "index": 62,
+        "order": 162,
+        "value": true,
+        "text": "角色语音同步口型",
+        "type": "bool"
+      },
+      "visemes": {
+        "index": 63,
+        "order": 163,
+        "value": true,
+        "text": "按发音变化唇形",
+        "type": "bool"
+      },
+      "mouthgain": {
+        "index": 64,
+        "order": 164,
+        "value": 85,
+        "text": "嘴部张合幅度",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "leadms": {
+        "index": 65,
+        "order": 165,
+        "value": 35,
+        "text": "口型提前量（毫秒）",
+        "type": "slider",
+        "min": 0,
+        "max": 95,
+        "editable": true
+      },
+      "speechmood": {
+        "index": 66,
+        "order": 166,
+        "value": true,
+        "text": "说话时的眼神与表情",
+        "type": "bool"
+      },
+      "sidepanel": {
+        "index": 67,
+        "order": 167,
+        "text": "右侧画面",
+        "type": "group"
+      },
+      "showrail": {
+        "index": 68,
+        "order": 168,
+        "value": false,
+        "text": "显示原画右侧七枚元素标记",
+        "type": "bool"
+      },
+      "timerpanel": {
+        "index": 69,
+        "order": 169,
+        "type": "group",
+        "text": "表盘倒计时"
+      },
+      "countdown": {
+        "index": 70,
+        "order": 170,
+        "type": "bool",
+        "text": "顺时针拖动外圈 · 每圈一小时",
+        "value": true
+      },
+      "timertrail": {
+        "index": 71,
+        "order": 171,
+        "type": "bool",
+        "text": "粉色轨迹 · 随圈数加深",
+        "value": true
+      },
+      "timervoice": {
+        "index": 72,
+        "order": 172,
+        "type": "bool",
+        "text": "倒计时结束 · 循环播放 TruE 人声版",
+        "value": true
+      },
+      "backgroundvoice": {
+        "index": 73,
+        "order": 173,
+        "type": "bool",
+        "text": "全屏暂停时仍播放 · 本机音乐提醒",
+        "value": true
+      },
+      "timerlevel": {
+        "index": 74,
+        "order": 174,
+        "type": "slider",
+        "text": "到点音乐音量 · 确认后恢复伴奏",
+        "value": 34,
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "songmatch": {
+        "index": 75,
+        "order": 175,
+        "type": "bool",
+        "text": "人声与伴奏 · 保持播放进度",
+        "value": true
+      },
+      "songfade": {
+        "index": 76,
+        "order": 176,
+        "type": "bool",
+        "text": "音乐切换 · 1.5 秒渐变",
+        "value": true
+      },
+      "attentionpanel": {
+        "index": 77,
+        "order": 177,
+        "type": "group",
+        "text": "相伴 · 目光与心情"
+      },
+      "gazehover": {
+        "index": 78,
+        "order": 178,
+        "type": "bool",
+        "text": "靠近菱星 · 偶尔看向它",
+        "value": true
+      },
+      "gazecollect": {
+        "index": 79,
+        "order": 179,
+        "type": "bool",
+        "text": "点亮星星 · 看向掌心再回望",
+        "value": true
+      },
+      "staremotion": {
+        "index": 80,
+        "order": 180,
+        "type": "bool",
+        "text": "点亮星星 · 微笑与惊喜",
+        "value": true
+      },
+      "stardust": {
+        "index": 81,
+        "order": 181,
+        "type": "bool",
+        "text": "点亮星星 · 星光飞向掌心",
+        "value": true
+      },
+      "gazedial": {
+        "index": 82,
+        "order": 182,
+        "type": "bool",
+        "text": "调整倒计时 · 看向表盘",
+        "value": true
+      },
+      "gazetimeup": {
+        "index": 83,
+        "order": 183,
+        "type": "bool",
+        "text": "时间到 · 看表盘再回望",
+        "value": true
+      },
+      "gazeack": {
+        "index": 84,
+        "order": 184,
+        "type": "bool",
+        "text": "确认提醒 · 温柔回望",
+        "value": true
+      },
+      "acksmile": {
+        "index": 85,
+        "order": 185,
+        "type": "bool",
+        "text": "确认提醒 · 闭眼微笑",
+        "value": true
+      },
+      "ackwave": {
+        "index": 86,
+        "order": 186,
+        "type": "bool",
+        "text": "确认提醒 · 晶体涟漪",
+        "value": true
+      },
+      "speechlook": {
+        "index": 87,
+        "order": 187,
+        "type": "bool",
+        "text": "对话 · 说话时回望",
+        "value": true
+      },
+      "speechfeel": {
+        "index": 88,
+        "order": 188,
+        "type": "bool",
+        "text": "对话 · 随台词改变神情",
+        "value": true
+      },
+      "replypanel": {
+        "index": 89,
+        "order": 189,
+        "type": "group",
+        "text": "相伴 · 情景语音"
+      },
+      "starline": {
+        "index": 90,
+        "order": 190,
+        "type": "bool",
+        "text": "寻星时偶尔回应",
+        "value": true
+      },
+      "finishline": {
+        "index": 91,
+        "order": 191,
+        "type": "bool",
+        "text": "集齐五颗 · 语音回应",
+        "value": true
+      },
+      "setline": {
+        "index": 92,
+        "order": 192,
+        "type": "bool",
+        "text": "设置倒计时 · 偶尔回应",
+        "value": true
+      },
+      "ackline": {
+        "index": 93,
+        "order": 193,
+        "type": "bool",
+        "text": "确认提醒 · 偶尔回应",
+        "value": true
+      },
+      "skymessage": {
+        "index": 94,
+        "order": 194,
+        "type": "bool",
+        "text": "接住流星或稀有星 · 语音回应",
+        "value": true
+      },
+      "stillpanel": {
+        "index": 95,
+        "order": 195,
+        "type": "group",
+        "text": "自然待机"
+      },
+      "freegaze": {
+        "index": 96,
+        "order": 196,
+        "type": "bool",
+        "text": "静候时偶尔欣赏星空",
+        "value": true
+      },
+      "idlesmile": {
+        "index": 97,
+        "order": 197,
+        "type": "bool",
+        "text": "静候时偶尔浅笑",
+        "value": true
+      },
+      "variedblink": {
+        "index": 98,
+        "order": 198,
+        "type": "bool",
+        "text": "不定时自然眨眼",
+        "value": true
+      },
+      "softblink": {
+        "index": 99,
+        "order": 199,
+        "type": "bool",
+        "text": "偶尔轻眨",
+        "value": true
+      },
+      "doubleblink": {
+        "index": 100,
+        "order": 200,
+        "type": "bool",
+        "text": "偶尔连续眨眼",
+        "value": true
+      },
+      "softpace": {
+        "index": 101,
+        "order": 201,
+        "type": "bool",
+        "text": "待机动作 · 轻微节奏变化",
+        "value": true
+      },
+      "eventpanel": {
+        "index": 102,
+        "order": 202,
+        "type": "group",
+        "text": "星空奇遇"
+      },
+      "wishmeteor": {
+        "index": 103,
+        "order": 203,
+        "type": "bool",
+        "text": "偶遇流星 · 轻点许愿",
+        "value": true
+      },
+      "rarestar": {
+        "index": 104,
+        "order": 204,
+        "type": "bool",
+        "text": "稀有星辰 · 粉晶、暖金与虹彩",
+        "value": true
+      },
+      "eventgaze": {
+        "index": 105,
+        "order": 205,
+        "type": "bool",
+        "text": "星空奇遇 · 目光跟随",
+        "value": true
+      },
+      "eventmood": {
+        "index": 106,
+        "order": 206,
+        "type": "bool",
+        "text": "星空奇遇 · 惊喜回应",
+        "value": true
+      },
+      "eventcount": {
+        "index": 107,
+        "order": 207,
+        "type": "bool",
+        "text": "在回忆星盘记录奇遇次数",
+        "value": true
+      },
+      "focuspanel": {
+        "index": 108,
+        "order": 208,
+        "type": "group",
+        "text": "专注计时"
+      },
+      "focuswork": {
+        "index": 109,
+        "order": 209,
+        "text": "专注模式",
+        "value": true,
+        "type": "bool"
+      },
+      "workmins": {
+        "index": 110,
+        "order": 210,
+        "text": "每轮专注（分钟）",
+        "value": 25,
+        "type": "slider",
+        "min": 1,
+        "max": 120,
+        "editable": true
+      },
+      "focusquiet": {
+        "index": 111,
+        "order": 211,
+        "text": "专注中暂停新的角色语音",
+        "value": true,
+        "type": "bool"
+      },
+      "focusstats": {
+        "index": 112,
+        "order": 212,
+        "text": "记录今日专注与近七天统计",
+        "value": true,
+        "type": "bool"
+      },
+      "focusarc": {
+        "index": 113,
+        "order": 213,
+        "text": "表盘内圈 · 当前阶段进度",
+        "value": true,
+        "type": "bool"
+      },
+      "restpanel": {
+        "index": 114,
+        "order": 214,
+        "type": "group",
+        "text": "休息与轮次"
+      },
+      "shortrest": {
+        "index": 115,
+        "order": 215,
+        "text": "短休与专注后的休息建议",
+        "value": true,
+        "type": "bool"
+      },
+      "shortmins": {
+        "index": 116,
+        "order": 216,
+        "text": "短休（分钟）",
+        "value": 5,
+        "type": "slider",
+        "min": 1,
+        "max": 30,
+        "editable": true
+      },
+      "longrest": {
+        "index": 117,
+        "order": 217,
+        "text": "长休与周期建议",
+        "value": true,
+        "type": "bool"
+      },
+      "longmins": {
+        "index": 118,
+        "order": 218,
+        "text": "长休（分钟）",
+        "value": 15,
+        "type": "slider",
+        "min": 1,
+        "max": 60,
+        "editable": true
+      },
+      "rounds": {
+        "index": 119,
+        "order": 219,
+        "text": "每几轮建议长休",
+        "value": 4,
+        "type": "slider",
+        "min": 2,
+        "max": 8,
+        "editable": true
+      },
+      "autorest": {
+        "index": 120,
+        "order": 220,
+        "text": "确认专注完成后自动开始休息",
+        "value": false,
+        "type": "bool"
+      },
+      "autowork": {
+        "index": 121,
+        "order": 221,
+        "text": "确认休息结束后自动开始下一轮专注",
+        "value": false,
+        "type": "bool"
+      },
+      "restcue": {
+        "index": 122,
+        "order": 222,
+        "text": "独立提醒 · 该休息了",
+        "value": true,
+        "type": "bool"
+      },
+      "remindmins": {
+        "index": 123,
+        "order": 223,
+        "text": "多久后提醒休息（分钟）",
+        "value": 40,
+        "type": "slider",
+        "min": 1,
+        "max": 180,
+        "editable": true
+      },
+      "repeatremin": {
+        "index": 124,
+        "order": 224,
+        "text": "确认独立休息提醒后再次计时",
+        "value": false,
+        "type": "bool"
+      },
+      "quickpanel": {
+        "index": 125,
+        "order": 225,
+        "type": "group",
+        "text": "表盘快捷操作"
+      },
+      "quicktimer": {
+        "index": 126,
+        "order": 226,
+        "text": "快捷倒计时 · 1 / 5 / 10 / 30 分",
+        "value": true,
+        "type": "bool"
+      },
+      "quickadjust": {
+        "index": 127,
+        "order": 227,
+        "text": "计时中快捷加减时间",
+        "value": true,
+        "type": "bool"
+      },
+      "adjustmins": {
+        "index": 128,
+        "order": 228,
+        "text": "每次加减（分钟）",
+        "value": 5,
+        "type": "slider",
+        "min": 1,
+        "max": 30,
+        "editable": true
+      },
+      "compacttimer": {
+        "index": 129,
+        "order": 229,
+        "text": "收起表盘时显示迷你计时条",
+        "value": true,
+        "type": "bool"
+      },
+      "finishpanel": {
+        "index": 130,
+        "order": 230,
+        "type": "group",
+        "text": "立绘 · 风与光"
+      },
+      "windhair": {
+        "index": 131,
+        "order": 231,
+        "text": "发梢与高处飘带 · 分层随风",
+        "value": true,
+        "type": "bool"
+      },
+      "windcloth": {
+        "index": 132,
+        "order": 232,
+        "text": "裙摆与薄纱 · 延迟回落",
+        "value": true,
+        "type": "bool"
+      },
+      "windscale": {
+        "index": 133,
+        "order": 233,
+        "text": "末端随风幅度",
+        "value": 85,
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "satinlight": {
+        "index": 134,
+        "order": 234,
+        "text": "发丝与绸缎 · 珠光",
+        "value": true,
+        "type": "bool"
+      },
+      "crystalcast": {
+        "index": 135,
+        "order": 235,
+        "text": "掌心晶石 · 映光",
+        "value": true,
+        "type": "bool"
+      },
+      "eyereflection": {
+        "index": 136,
+        "order": 236,
+        "text": "双眼 · 星光倒影与瞳孔层次",
+        "value": true,
+        "type": "bool"
+      },
+      "artpanel": {
+        "index": 137,
+        "order": 237,
+        "type": "group",
+        "text": "星海 · 画面细节"
+      },
+      "starglass": {
+        "index": 138,
+        "order": 238,
+        "text": "寻星 · 晶芒与微光",
+        "value": true,
+        "type": "bool"
+      },
+      "petalsdepth": {
+        "index": 139,
+        "order": 239,
+        "text": "花瓣 · 远近层次与避让",
+        "value": true,
+        "type": "bool"
+      },
+      "astraldial": {
+        "index": 140,
+        "order": 240,
+        "text": "时钟与倒计时 · 淡银星轨与悬停刻度",
+        "value": true,
+        "type": "bool"
+      },
+      "astralfocus": {
+        "index": 141,
+        "order": 241,
+        "text": "专注与迷你计时 · 琉璃薄光",
+        "value": true,
+        "type": "bool"
+      },
+      "astraljournal": {
+        "index": 142,
+        "order": 242,
+        "text": "回忆星盘 · 花叶星轨",
+        "value": true,
+        "type": "bool"
+      },
+      "fullheight": {
+        "index": 143,
+        "order": 243,
+        "text": "全景构图 · 宽屏保留发梢与裙摆",
+        "value": true,
+        "type": "bool"
+      },
+      "skyclock": {
+        "index": 144,
+        "order": 244,
+        "text": "时钟位置 · 移至晶石上方的星空",
+        "value": true,
+        "type": "bool"
+      },
+      "harmonypanel": {
+        "index": 145,
+        "order": 245,
+        "type": "group",
+        "text": "画面精修 · 立绘与留白"
+      },
+      "cleanplate": {
+        "index": 146,
+        "order": 246,
+        "text": "背景 · 清除发丝与裙边残影",
+        "value": true,
+        "type": "bool"
+      },
+      "softbreath": {
+        "index": 147,
+        "order": 247,
+        "text": "待机 · 轻缓呼吸与重心变化",
+        "value": true,
+        "type": "bool"
+      },
+      "headpoise": {
+        "index": 148,
+        "order": 248,
+        "text": "头部 · 轻微转动与回落",
+        "value": true,
+        "type": "bool"
+      },
+      "wristpoise": {
+        "index": 149,
+        "order": 249,
+        "text": "手腕与前臂 · 延迟跟随",
+        "value": true,
+        "type": "bool"
+      },
+      "breeze": {
+        "index": 150,
+        "order": 250,
+        "text": "发尾与薄纱 · 错开风向与回落",
+        "value": true,
+        "type": "bool"
+      },
+      "softgaze": {
+        "index": 151,
+        "order": 251,
+        "text": "眼神 · 柔和注视与回望",
+        "value": true,
+        "type": "bool"
+      },
+      "nightbalance": {
+        "index": 152,
+        "order": 252,
+        "text": "星空与题字 · 降低装饰亮度",
+        "value": true,
+        "type": "bool"
+      },
+      "softstars": {
+        "index": 153,
+        "order": 253,
+        "text": "寻星 · 靠近时提亮",
+        "value": true,
+        "type": "bool"
+      },
+      "quietwork": {
+        "index": 154,
+        "order": 254,
+        "text": "专注期间 · 淡化花瓣与星光",
+        "value": true,
+        "type": "bool"
+      },
+      "cleartype": {
+        "index": 155,
+        "order": 255,
+        "text": "文字周围 · 柔和避让光效",
+        "value": true,
+        "type": "bool"
+      },
+      "airedial": {
+        "index": 156,
+        "order": 256,
+        "text": "时钟 · 简洁日期与悬停入口",
+        "value": true,
+        "type": "bool"
+      },
+      "lightmenu": {
+        "index": 157,
+        "order": 257,
+        "text": "专注 · 分组菜单与轻量计时条",
+        "value": true,
+        "type": "bool"
+      },
+      "tiedjournal": {
+        "index": 158,
+        "order": 258,
+        "text": "回忆 · 与时钟共用圆心和星轨",
+        "value": true,
+        "type": "bool"
+      }
+    },
+    "supportsaudioprocessing": false
+  },
+  "preview": "preview.jpg",
+  "visibility": "private",
+  "version": 0
+}
